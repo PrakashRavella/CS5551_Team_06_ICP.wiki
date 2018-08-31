@@ -20,7 +20,9 @@ I  the weather.html file . created the ng controller weather and have taken two 
 Get weather Function is used to get the values of the hours  and temperature of the Selected city .
 
 
-
+References 
+1.www.w3schools.com
+2.https://www.wunderground.com/
 
 
 

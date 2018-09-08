@@ -1,0 +1,14 @@
+In this ICP we need bulid an application where the the nutrition API and Watson Text to Speech API is used to Complete the Application 
+We will Create the Controller
+
+
+APIs
+Many web services have APIs for other programmers to create external tools to interface with them. In this tutorial, we are going to be using some APIs (similar to Tutorial 2), but instead of using the teacher's API key, we need to generate our own.
+
+!https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP3/Documentation/Code.PNG(Code)!
+
+In this Code we have Taken the Controller in which we pass the the function to both the Nurution API and the IBM watson Text to Speech `
+
+
+
+

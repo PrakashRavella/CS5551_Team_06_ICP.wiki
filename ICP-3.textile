@@ -1,7 +1,7 @@
 In this ICP we need bulid an application where the the nutrition API and Watson Text to Speech API is used to Complete the Application 
 
 
-@<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">

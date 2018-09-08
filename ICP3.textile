@@ -14,7 +14,7 @@ When we Execute the Code the Output of the application will look like this
 .!https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP3/Documentation/Output%20Final.png(Final Output)!
 
 
-In Finally the Programming is acheived using AngularJs and Bootstrap .
+In Finally the Problem is acheived using AngularJs and Bootstrap .
 
 
 

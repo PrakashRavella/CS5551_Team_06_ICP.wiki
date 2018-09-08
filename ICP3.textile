@@ -7,7 +7,11 @@ Many web services have APIs for other programmers to create external tools to in
 
 !https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP3/Documentation/Code.PNG(Code)!
 
-In this Code we have Taken the Controller in which we pass the the function to both the Nurution API and the IBM watson Text to Speech `
+In this Code we have Taken the Controller in which we pass the the function to both the Nurution API and the IBM watson Text to Speech ng repeat function to calculate the no of carories servred .
+
+When we Execute the Code the Output of the application will look like this 
+
+.!https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP3/Documentation/Output%20Final.png(Final Output)!
 
 
 

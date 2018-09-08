@@ -1,0 +1,60 @@
+In this ICP we need bulid an application where the the nutrition API and Watson Text to Speech API is used to Complete the Application 
+
+
+@<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nutrition Value </title>
+</head>
+
+
+<body style="background-color:#c8f442;">
+
+</html>
+</style>
+   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.4/angular.min.js" type="application/javascript"></script>
+</head>
+<body>
+<div class="container" ng-app="item" ng-controller="itemctrl">
+<h1 style=" text-align: center;"><strong>Nutrition Calculator </strong></h1>
+<div style=" text-align: center;"> Enter The Item: <input type="text" ng-model="inputType"> </div>
+<br>
+<br>
+<div style="text-align: center;">
+<button id="btn btn-info" ng-click="getitem()"> Submit Item </button>
+</div>
+<br/>
+<br/>
+<div style="text-align: center;">
+<div ng-repeat="x in calculation">
+<strong>Calories: {{x.fields.nf_calories}}</span></div></strong>
+<div ng-repeat="x in calculation">
+<strong> Serving Weight in Grams: {{x.fields.nf_serving_weight_grams}}</span></div></strong>
+</div>
+<script>
+angular.module('item',[])
+   .controller('itemctrl', function($scope, $http) {
+$scope.getitem = function() {
+    var wURL = 'https://stream.watsonplatform.net/text-to-speech/api/v1/' +
+    'synthesize?username=ea225df3-debb-4784-a3a2-34e07cdfdb0a&password=PEypklf5hsnl&text=' + $scope.inputType;
+
+    var mySound = new Audio(wURL );
+    mySound.play();
+    var url = 'https://api.nutritionix.com/v1_1/search/' + $scope.inputType+ '?results=0:1&fields=*&appId=bbf6fc21&appKey=55a61d847b17f9d5748e8cbfb2f60b1c';
+$http.get(url).success(function(data) {
+    console.log(data.hits);
+    $scope.calculation = data.hits;
+}).error(function(data, status, headers, config) {
+alert(status+' '+data);
+});
+}
+
+});
+</script>
+</body>
+</html>
+
+
+

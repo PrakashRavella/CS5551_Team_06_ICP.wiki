@@ -1,15 +1,6 @@
 In this ICP we need bulid an application where the the nutrition API and Watson Text to Speech API is used to Complete the Application 
 We will Create the Controller
 
-<div class="container" ng-app="item" ng-controller="itemctrl">
-<h1 style=" text-align: center;"><strong>Nutrition Calculator </strong></h1>
-<div style=" text-align: center;"> Enter The Item: <input type="text" ng-model="inputType"> 
-<br>
-<br>
-<div style="text-align: center;">
-<button id="btn btn-info" ng-click="getitem()"> Submit Item </button>
-</div>
-<br/>
 
 In the Above code we will create the controller which is used to get the details from the API Button In the URL 
 

@@ -104,6 +104,22 @@ The Translate application is achieved using the Android spinner and the and the 
 * 2.https://developer.android.com/guide/topics/ui/controls/spinner
 
 
+Linear Layout  -  Arranges elements either vertically or horizontally. i.e. in a row or column.
+
+Relative Layout - Arranges elements relative to parent or other elements. When you have scenarios like - place this TextView in right of ImageView and below particular EditText - Relative Layout can help in that scenarios.
+
+ConstraintLayout - is mainly designed for the programmers so that they can easily design the layout using the Visual Editor instead of building the layout with hand via XML. 
+
+
+2. 
+Implicit Intent : In this Android Components should perform which is called Component
+
+
+Explicit intent : specifies the component to be invoked from activity i.e , we can  call other activity with in the program .
+
+3.No there is No need of main program in android Because we have the onCreate() function which automatically starts the process so there is no need of main function in Android
+
+
 
 
 

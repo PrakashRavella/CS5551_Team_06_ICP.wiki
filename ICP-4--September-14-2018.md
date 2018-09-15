@@ -32,6 +32,83 @@ We have the Login Page where we give the details for the application
 We have  implemented the given criteria of the project 
 https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP%204/Documents/Output%201.png
 
+***
+
+## Code : 
+
+````
+   Spinner firstlang;
+    String[] Language={"Telugu","Hindi","English"};
+    String[] outputLanguage={"Telugu","Hindi","English"};
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_translate);
+        Toolbar toolbar = (Toolbar) findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
+        outputTextView = (TextView) findViewById(R.id.txt_Result);
+        dropdown = (Spinner) findViewById(R.id.spinner2);
+        ArrayAdapter ad = new ArrayAdapter(this,android.R.layout.simple_spinner_item,Language);
+        ad.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        dropdown.setAdapter(ad);
+
+        firstlang = (Spinner) findViewById(R.id.spinner1);
+        ArrayAdapter ad1 = new ArrayAdapter(this,android.R.layout.simple_spinner_item,outputLanguage);
+        ad.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        firstlang.setAdapter(ad1);
+````
+In this We have Created the Two Spinners for the process and taken the strings Language and output language 
+and created the Array Adaptor ad and sent the data to the drop down.
+
+````
+public void translateText(View v) {
+        TextView sourceTextView = (TextView) findViewById(R.id.txt_Email);
+        String LanStore = dropdown.getSelectedItem().toString();
+        String Lancode="";
+        if(LanStore.equalsIgnoreCase("Telugu")){
+            Lancode="te";
+        }
+        if(LanStore.equalsIgnoreCase("Hindi")){
+            Lancode="hi";
+        }
+        if(LanStore.equalsIgnoreCase("English")){
+            Lancode="en";
+        }
+        String LanStore1 = firstlang.getSelectedItem().toString();
+        String Lancode1="";
+        if(LanStore1.equalsIgnoreCase("Telugu")){
+            Lancode1="te";
+        }
+        if(LanStore1.equalsIgnoreCase("Hindi")){
+            Lancode1="hi";
+        }
+        if(LanStore1.equalsIgnoreCase("English")){
+            Lancode1="en";
+        }
+        sourceText = sourceTextView.getText().toString();
+        String getURL = "https://translate.yandex.net/api/v1.5/tr.json/translate?" +
+                "key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e." +
+                "c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&text=" + sourceText +"&" +
+                "lang="+Lancode1+"-"+Lancode+"&[format=plain]&[options=1]&[callback=set]";//The API service URL
+        final String response1 = "";
+````
+In this we have done the translate text function and we have also created strings and used the yandex api to procees the information .in this we have created the if condition so that the value goes to the api and gives the necessary output .
+
+
+## Conclusion : 
+
+The Translate application is achieved using the Android spinner and the and the Yandex API
+
+## References : 
+* 1.https://tech.yandex.com/translate/
+* 2.https://developer.android.com/guide/topics/ui/controls/spinner
+
+
+
+
+
+
+
 
 
 

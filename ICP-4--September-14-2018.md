@@ -28,6 +28,13 @@ We have the Login Page where we give the details for the application
 ![Login Image](https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP%204/Documents/Login.png)
 
 
+## OutPut Details  : 
+We have  implemented the given criteria of the project 
+https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP%204/Documents/Output%201.png
+
+
+
+
 
 
 

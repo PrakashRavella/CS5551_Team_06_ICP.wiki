@@ -80,6 +80,13 @@ In this we have got the user location details and also the lattitide and longitu
 
 ![](https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP%205/Documents/Output%204.png)
 
+## COnclusion : 
+
+Using the Googlr Map Api and Location Manager We have Solved the Problem In the ICP
+
+## References 
+1. https://cloud.google.com/maps-platform/
+
 
 
 

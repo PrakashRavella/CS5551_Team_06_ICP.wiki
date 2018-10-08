@@ -4,6 +4,14 @@ Create your own firebase account enable authentication using email and password 
 
 
 
+Outputs : 
+![Android Login](https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP%207/Documents/Android%20Login.png)
+
+
+![Saving Camera Images ](https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP%207/Documents/Camera%20Images.png)
+
+
+
 
 
 

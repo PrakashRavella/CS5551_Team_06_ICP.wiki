@@ -17,3 +17,8 @@ Outputs :
 
 
 Youtube Link : https://www.youtube.com/watch?v=3A-IT-av5Dg
+
+## Conclusion : 
+
+We have Created the Ionic Android Application Using the Ionic Android Framework
+Added the Email Quthentication using the Google Firebase Database .

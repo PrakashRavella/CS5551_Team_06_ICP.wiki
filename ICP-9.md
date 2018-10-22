@@ -8,14 +8,14 @@ Create an application using client-server model from MEAN stack framework:
 # OutPuts : 
 
 This is the Web page of the Storing Student Details in the Data Base 
-https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP9/Documents/Create%20Page.PNG
+![](https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP9/Documents/Create%20Page.PNG)
 
 
 We have Sucessfully Inserted values to the Data Base 
-https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP9/Documents/Data%20Stored%20Succesfully.PNG
+![Image ](https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP9/Documents/Data%20Stored%20Succesfully.PNG)
 
 We have Succesfully Retrived the data from the data base using query's 
-https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP9/Documents/Fetched%20Details.PNG
+![](https://github.com/PrakashRavella/CS5551_Team_06_ICP/blob/master/ICP9/Documents/Fetched%20Details.PNG)
 
 
 
